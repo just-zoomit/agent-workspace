@@ -1,0 +1,81 @@
+{
+  "id": "agent-harness",
+  "version": "0.1.0",
+  "title": "Understanding AI Agent Harnesses",
+  "description": "Learn how agent harnesses work, explore their components, evaluate engineering decisions, and build your first implementation.",
+  "author": {
+    "name": "Agent Workspace",
+    "username": "agent-workspace"
+  },
+  "tags": [
+    "TypeScript",
+    "AI Agents",
+    "Architecture"
+  ],
+  "sections": [
+    {
+      "id": "introduction",
+      "title": "Introduction to agent harnesses",
+      "file": "01-introduction.mdx",
+      "objectives": [
+        "Identify which decisions belong to the harness."
+      ]
+    },
+    {
+      "id": "stack",
+      "title": "Choosing your development stack",
+      "file": "02-stack.mdx",
+      "objectives": [
+        "Compare TypeScript and Python in the same workload."
+      ]
+    },
+    {
+      "id": "loop",
+      "title": "Understanding the agent loop",
+      "file": "03-loop.mdx",
+      "objectives": [
+        "Bound a turn loop and carry tool results forward."
+      ]
+    },
+    {
+      "id": "tools",
+      "title": "Tool discovery and execution",
+      "file": "04-tools.mdx",
+      "objectives": [
+        "Validate and authorize a tool call."
+      ]
+    },
+    {
+      "id": "memory",
+      "title": "Context and memory management",
+      "file": "05-memory.mdx",
+      "objectives": [
+        "Distinguish the current prompt from durable state."
+      ]
+    },
+    {
+      "id": "frameworks",
+      "title": "Comparing agent frameworks",
+      "file": "06-frameworks.mdx",
+      "objectives": [
+        "Evaluate framework boundaries and portability."
+      ]
+    },
+    {
+      "id": "production",
+      "title": "Production considerations",
+      "file": "07-production.mdx",
+      "objectives": [
+        "Plan cancellation, measurement, and safe retries."
+      ]
+    }
+  ],
+  "sources": [
+    "src/agent.ts",
+    "src/tools.ts"
+  ],
+  "references": [
+    "https://developer.mozilla.org/en-US/docs/Web/API/AbortSignal",
+    "https://www.typescriptlang.org/docs/handbook/2/narrowing.html"
+  ]
+}

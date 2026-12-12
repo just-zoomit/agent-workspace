@@ -1,0 +1,7 @@
+# A timeout leaves an unknown outcome
+
+A timeout tells the caller it stopped waiting. The server may still process the request, or may have completed the operation before the response was lost. Retrying a write can therefore produce a second effect.
+
+<Diagram title="The uncertain interval" steps={["Send the request", "The service may commit the write", "The caller times out", "Resolve the operation status"]} />
+
+<Checkpoint question="Can a timeout alone prove a write failed?" answer="No. Ask the service for operation status or use its retry contract." />

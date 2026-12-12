@@ -1,0 +1,20 @@
+# Production considerations
+
+Set separate budgets for model calls, tool calls, time, and resource use. Give each run a correlation ID. Record timings and status at each boundary, and avoid writing raw prompts or credentials to logs.
+
+## Measure end-to-end behavior
+
+Measure cold and warm starts separately. Record queue time, model time, and individual tool durations under the same workload. Report observed distributions alongside sample size and test conditions.
+
+<Concept title="Observability budgets" kind="configuration" description="Define trace boundaries, a run deadline, turn limits, and a retention policy." />
+
+```typescript
+const deadline = AbortSignal.timeout(15_000);
+const signal = AbortSignal.any([callerSignal, deadline]);
+```
+
+## Retry deliberately
+
+Classify request failures. Retry transient reads within the overall budget. For writes, require a stable operation identifier and verify whether a previous attempt completed before retrying.
+
+<AuthorMoment title="The first production incident I would rehearse" instructor="Agent Workspace" presentation="inline" />

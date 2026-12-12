@@ -1,0 +1,15 @@
+# Choosing your development stack
+
+Match the runtime to the people who will operate it and to the dependencies you already rely on. TypeScript makes shared web contracts convenient. Python has an established ecosystem for data processing and evaluation. Both can implement the same bounded control loop.
+
+<Comparison title="TypeScript versus Python for agents" />
+
+## Start with a local boundary
+
+The example is transport-independent. Its model and tools are injected, so tests can run with deterministic responses and without credentials.
+
+<Command command="pnpm test" executable explorable />
+
+<Concept title="Runtime validation" description="A schema validates data returned by a model or tool at runtime." kind="dependency" />
+
+<AuthorMoment title="Why this example uses TypeScript" instructor="Agent Workspace" presentation="bubble" />

@@ -1,0 +1,14 @@
+{
+  "id": "reliable-tool-calls",
+  "version": "0.1.0",
+  "title": "Making Tool Calls Safe to Retry",
+  "description": "Follow a timed-out tool call, distinguish retryable reads from writes, and design an idempotency boundary.",
+  "author": { "name": "Mara Lin", "username": "mara-lin" },
+  "tags": ["TypeScript", "Reliability"],
+  "sections": [
+    { "id": "timeout", "title": "A timeout leaves an unknown outcome", "file": "01-timeout.mdx", "objectives": ["Explain why a response timeout says little about the remote effect."] },
+    { "id": "idempotency", "title": "Record a stable operation identifier", "file": "02-idempotency.mdx", "objectives": ["Design a deduplication boundary for a retried operation."] }
+  ],
+  "sources": [],
+  "references": ["https://datatracker.ietf.org/doc/html/rfc9110#section-9.2.2"]
+}

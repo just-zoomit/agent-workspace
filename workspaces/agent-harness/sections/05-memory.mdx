@@ -1,0 +1,11 @@
+# Context and memory management
+
+The model sees the context supplied for the current call. Durable state lives outside that context. Keep canonical tool results and provenance in durable storage, then assemble the smallest relevant working set for each model call.
+
+<Diagram title="Assembling context" steps={["Load recent turns", "Retrieve relevant records", "Apply token budget", "Attach source references", "Call the model"]} />
+
+## Summarize with provenance
+
+Store a summary with identifiers for the original records. Keep recent observations intact when exact fields matter. Test the same task with and without compression to spot lost constraints.
+
+<Concept title="Working context" description="The curated messages and records included in a single model call." />

@@ -1,0 +1,12 @@
+# Record a stable operation identifier
+
+Assign a unique operation ID to the intended effect. Retry with the same ID and payload. Where possible, store the ID and effect in the same transaction, then return the recorded result for repeated requests.
+
+```typescript
+const operation = { id: crypto.randomUUID(), payload: { recordId } };
+await submitWithRetry(operation, { maxAttempts: 3 });
+```
+
+The sample assumes the submission endpoint enforces the operation ID and associates it with the original payload. A caller-generated value alone provides no deduplication.
+
+<Concept title="Idempotency boundary" description="The service boundary that limits one logical request to its intended effect." />

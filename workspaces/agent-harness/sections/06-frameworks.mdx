@@ -1,0 +1,11 @@
+# Comparing agent frameworks
+
+An explicit loop is a small starting point for linear workflows. A graph-based runtime can make branching and checkpointing easier to inspect. An SDK can simplify model interoperability and streaming, while leaving workflow policy to your application.
+
+## Compare a failure before committing
+
+Run the same workflow through a timeout, an invalid tool request, and an interrupted process. Look for an inspectable state transition, a way to restore from a checkpoint, and a clear explanation of which effects will repeat.
+
+<Explore topic="Explicit loops, provider SDKs, and graph runtimes" actions={["explain", "libraries", "limitations"]} />
+
+<Checkpoint question="What belongs in a checkpoint for a write-capable workflow?" answer="Persist the current state, completed operation identifiers, and any pending operation required to resume safely." />

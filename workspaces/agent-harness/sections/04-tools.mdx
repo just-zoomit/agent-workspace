@@ -1,0 +1,11 @@
+# Tool discovery and execution
+
+Publish narrow descriptions, argument schemas, and stable tool names. At execution time, resolve the name against an allowlist and validate arguments before calling a handler. Authorization belongs at dispatch because the caller and requested resource may vary each turn.
+
+<CodeExample file="src/tools.ts" language="typescript" />
+
+## Shape the result
+
+Return a small, structured result with a status and useful fields. Treat returned text as data. An instruction embedded in a retrieved document does not grant permission for another action.
+
+<Explore topic="Tool authorization and result boundaries" actions={["explain", "security", "limitations"]} />

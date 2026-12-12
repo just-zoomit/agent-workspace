@@ -1,0 +1,13 @@
+# Understanding the agent loop
+
+After each model call, the harness distinguishes a final answer from a proposed tool call. A successful tool result is added to the next turn. A turn budget bounds the total number of model decisions, including the decision that produces the final answer.
+
+<CodeExample file="src/agent.ts" language="typescript" />
+
+## Add a deadline separately
+
+A turn budget cannot cap the time spent waiting on an individual network call. Pass a cancellation signal into both the model and dispatcher. Each implementation needs to honor it.
+
+<DeepDive topic="Turn budgets and cancellation" />
+
+<Checkpoint question="What should the client receive when the turn budget is exhausted?" answer="A structured outcome that distinguishes budget exhaustion from a final model answer." />

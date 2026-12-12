@@ -1,0 +1,53 @@
+{
+  "name": "agent-workspace",
+  "version": "0.1.0",
+  "private": true,
+  "packageManager": "pnpm@9.15.4",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:e2e": "playwright test",
+    "predev": "node scripts/prepare-monaco.mjs",
+    "prebuild": "node scripts/prepare-monaco.mjs"
+  },
+  "dependencies": {
+    "next": "16.5.1",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "lucide-react": "0.544.0",
+    "@monaco-editor/react": "4.7.0",
+    "monaco-editor": "0.52.2",
+    "zustand": "5.0.8",
+    "react-resizable-panels": "2.1.9",
+    "zod": "4.6.7",
+    "unified": "11.0.5",
+    "remark-parse": "11.0.0",
+    "remark-mdx": "3.1.0",
+    "remark-rehype": "11.1.2",
+    "rehype-sanitize": "6.0.0",
+    "hast-util-to-jsx-runtime": "2.3.6",
+    "@radix-ui/react-slot": "1.2.3",
+    "class-variance-authority": "0.7.1",
+    "clsx": "2.1.1",
+    "tailwind-merge": "3.3.1"
+  },
+  "devDependencies": {
+    "typescript": "5.9.2",
+    "@types/react": "19.1.12",
+    "@types/react-dom": "19.1.9",
+    "@types/node": "22.18.1",
+    "eslint": "9.35.0",
+    "eslint-config-next": "16.5.1",
+    "vitest": "3.2.4",
+    "@playwright/test": "1.58.2",
+    "tailwindcss": "4.3.5",
+    "@tailwindcss/postcss": "4.3.5"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

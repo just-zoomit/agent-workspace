@@ -1,0 +1,15 @@
+# Introduction to agent harnesses
+
+A model can suggest what to do next. An agent harness turns that suggestion into a controlled workflow. It decides which tools are available, validates and dispatches requests, stores observations, and decides when to stop.
+
+<Diagram title="The harness at a glance" steps={["Accept a task", "Ask the model", "Validate the proposed action", "Run an approved tool", "Return a result or continue"]} />
+
+## Draw the boundary
+
+Think of the model as an unreliable decision service. It can return useful text, request an absent tool, or describe arguments that do not meet a schema. The harness owns the policy at those boundaries and can be tested with a deterministic model stub.
+
+<Concept title="The orchestration boundary" description="The harness owns lifecycle, policy, state and tool I/O; the model proposes text and actions." />
+
+<AuthorMoment title="Why the harness matters" instructor="Agent Workspace" presentation="bubble" transcript="Start by making the orchestration boundary explicit. Model calls, tool dispatch, and termination are separate responsibilities." />
+
+<Checkpoint question="Who enforces a tool timeout?" answer="The harness or the tool client enforces it. The model can be told about a timeout, but cannot enforce the deadline." />
